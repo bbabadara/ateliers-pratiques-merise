@@ -54,3 +54,31 @@ Le dossier `projet-final/` contient la modélisation MERISE complète de l'appli
 | MySQL Workbench | Ingénierie de base de données | mysql.com/products/workbench |
 
 ---
+
+## 🔗 Parcours et liens vers les autres cours
+
+Ce cours fait partie d'un ensemble de 6 supports pédagogiques disponibles dans le dossier parent `cours-php/`.
+
+| Cours | Dossier | Thème principal | Niveau |
+|-------|---------|-----------------|--------|
+| **PHP POO → Laravel** | `cours-php/` | POO, architecture type Laravel, API REST, projet bibliothèque | Débutant → Avancé |
+| **PHP Fondamentaux** | `cours-php-fondamentaux/` | Syntaxe, console CLI, procédural, sessions, PDO, fichiers, sécurité, SPA, MVC maison | Débutant → Intermédiaire |
+| **Java** | `cours-java/` | POO, architecture en couches, Spring Boot, MVC, JPA, API REST, Security | Intermédiaire → Avancé |
+| **Python** | `cours-python/` | POO, architecture en couches console, Flask, SQLAlchemy, API REST, Django | Intermédiaire → Avancé |
+| **UML** | `cours-uml/` | Cas d'utilisation, classes, séquences, activités, états, composants, déploiement (StarUML) | Conception |
+
+### 🗺️ Parcours suggéré depuis ce cours
+
+1. **Java** — pour implémenter le modèle de données MERISE avec Spring Boot
+2. **Python** — pour implémenter le modèle de données avec Flask ou Django
+3. **UML** — pour compléter la modélisation avec les diagrammes de classes et séquences
+
+### 🏗️ Projet interconnecté
+
+Un **projet transversal Médiathèque complète** assemble tous les cours :
+- API REST Java (Spring Boot)
+- Interface web PHP procédural (consomme l'API Java)
+- Scripts Python d'automatisation
+- Conception UML et MERISE
+
+Voir : `../projet-intercours/README.md`
