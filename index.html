@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours MERISE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-amber-700 text-white">
+        <div class="max-w-5xl mx-auto px-6 py-12">
+            <p class="text-amber-200 text-sm font-semibold uppercase tracking-wider">Cours de modélisation MERISE</p>
+            <h1 class="text-3xl sm:text-4xl font-bold mt-2">MERISE — Systèmes d'Information</h1>
+            <p class="mt-3 text-amber-100">7 ateliers pratiques guidés pour apprendre la modélisation MERISE (données et traitement). Chaque atelier = un modèle, un cours détaillé, un exercice guidé et un exercice libre. Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-xl font-bold text-slate-700 mb-6">Choisissez votre atelier MERISE</h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Phase 1 : Introduction et Données -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4">📐 Phase 1 — Introduction et Modèle de Données</div>
+
+            <a href="atelier-00-introduction-merise/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">00</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Introduction MERISE</h3>
+                <p class="mt-1 text-sm text-slate-500">Présentation, niveaux d'abstraction, méthodologie</p>
+            </a>
+
+            <a href="atelier-01-mcd-conceptuel-donnees/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">01</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MCD — Conceptuel Données</h3>
+                <p class="mt-1 text-sm text-slate-500">Entités, associations, cardinalités, identifiants</p>
+            </a>
+
+            <a href="atelier-02-mld-logique-donnees/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">02</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MLD — Logique Données</h3>
+                <p class="mt-1 text-sm text-slate-500">Tables, clés primaires, clés étrangères, normalisation</p>
+            </a>
+
+            <a href="atelier-03-mpd-physique-donnees/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">03</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MPD — Physique Données</h3>
+                <p class="mt-1 text-sm text-slate-500">Types SQL, index, contraintes, stockage</p>
+            </a>
+
+            <!-- Phase 2 : Traitement et Organisation -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">📐 Phase 2 — Modèle de Traitement et Organisation</div>
+
+            <a href="atelier-04-mct-conceptuel-traitement/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">04</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MCT — Conceptuel Traitement</h3>
+                <p class="mt-1 text-sm text-slate-500">Processus, flux de données, découpages</p>
+            </a>
+
+            <a href="atelier-05-mlt-logique-traitement/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">05</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MLT — Logique Traitement</h3>
+                <p class="mt-1 text-sm text-slate-500">Algorithmes, structuration, pseudo-code</p>
+            </a>
+
+            <a href="atelier-06-mot-organisationnel/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-100 text-amber-700 font-bold text-sm">06</span>
+                <h3 class="mt-3 font-semibold text-slate-800">MOT — Organisationnel</h3>
+                <p class="mt-1 text-sm text-slate-500">Acteurs, rôles, organigramme, répartition des tâches</p>
+            </a>
+
+            <div class="mt-10 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-lg font-bold text-slate-700">🏛️ Projet final — Bibliothèque numérique (MERISE complet)</h2>
+                <p class="mt-2 text-slate-600">Modélisation MERISE complète : MCD, MLD, MPD, MCT, MLT, MOT rassemblés dans un projet fil rouge.</p>
+                <a href="projet-final/README.md" class="mt-4 inline-block bg-amber-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-amber-700 transition">Voir le projet final</a>
+            </div>
+
+            <p class="mt-10 text-center text-sm text-slate-400">
+                Outil recommandé : Draw.io (diagrams.net) ou tout outil de dessin.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>
